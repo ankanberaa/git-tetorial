@@ -6,3 +6,5 @@ c="rty"
 b="hi wellcome"
 print(text)
 print(b)
+
+h="123"
