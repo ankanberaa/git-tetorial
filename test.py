@@ -4,3 +4,4 @@ b="welcome to my git"
 c="rty"
 
 b="hi wellcome"
+print(text)
